@@ -5,7 +5,7 @@
 - Overlay's hotkey is set to default *Alt+Z*
 - Screen resolution is 1920x1080
 - Screen has a standard color scheme
-- All changes in `config.csv` (if you made any) were made according to guide in the next section, and no other files were manually changed after the installation
+- All changes in `config.csv` (if you made any) were made according to the guidelines provided in the next section, and no other files were manually changed after the installation
 
 # Count-in setup
 *Most likely you don't need to care about this feature, added this just "in case".*
