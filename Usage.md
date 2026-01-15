@@ -1,5 +1,5 @@
 # Requirements
-*Note that the application will NOT work if your system doesn't meet any of them:*
+*Note that the application will NOT work if your system configuration doesn't meet any of them:*
 
 - NVIDIA App is installed and correctly running in your system
 - Overlay's hotkey is set to default *Alt+Z*
