@@ -1,5 +1,3 @@
-No need to do anything after the installation.
-
 # Requirements
 *Note that the application will NOT work if your system configuration doesn't meet any of them:*
 
