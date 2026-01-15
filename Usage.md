@@ -8,7 +8,9 @@
 - All changes in `config.csv` (see next chapter) were made correctly, and no other files were manually changed after the installation
 
 # Count-in setup
-If you have a weak PC, NVIDIA App's overlay may launch too slow and you will get this error: *"NVIDIA App is either not installed or not running yet. Also, make sure that your overlay's hotkey is set to Alt+Z, otherwise, you will not be able to use this tool."*
+*Most likely you don't need to care about this feature, added this just "in case".*
+
+If you have a weak PC, NVIDIA App's overlay may launch too slow and you will get this error: *"NVIDIA App is either not installed or not running yet. Also, make sure that your overlay's hotkey is set to Alt+Z, otherwise, you will not be able to use this tool."* Note that this error may occur in multiple cases, so it doesn't necessarily mean that your problem lies in here.
 
 In this case, you can extend the wait time (count-in) before tool will start the auto-enabling process. In order to do that, go to the application folder that was specified during the installation (C:\Program Files or C:\Users\user\AppData\Local\Programs by default), then open `config.csv` file. There you will only need to change the value under the "Count-in" key according to the desired amount of wait time in seconds. This value can be either an integer or a floating-point number from 0 (no count-in at all) up to 15 seconds. Please, don't change any other fields as this will lead to inevitable program crashes, so that you will no longer be able to use the application unless you reset or re-install it.
 
