@@ -1,4 +1,4 @@
-There is no need to do anything else after the [installation](https://github.com/codelao/nvidia-replays-auto-enable/wiki/Install-or-uninstall#installation) - program will run only once upon each system startup.
+There is no need to do anything else after the [installation](https://github.com/codelao/nvidia-replays-auto-enable/wiki/Install-or-uninstall#installation) - program will run only once upon each system startup. *Note that it will not re-enable replays more than once after startup.*
 
 **Also, feel free to [report a bug](https://github.com/codelao/nvidia-replays-auto-enable/issues) or [submit your feedback to the author](https://forms.gle/B75rdbfKDPnoWwLaA).**
 
